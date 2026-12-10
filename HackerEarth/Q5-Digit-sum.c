@@ -35,7 +35,7 @@ int main(){
             num = num / 10;
         }
         firstDigit = num;
-        printf("%d", firstDigit + lastDigit);
+        printf("%d\n", firstDigit + lastDigit);
         T--;
     }
 }

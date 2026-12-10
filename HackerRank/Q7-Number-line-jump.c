@@ -1,4 +1,4 @@
-//                                Question 4 : Number Line Jumps
+//                                Question 7 : Number Line Jumps
 
 // You are given two kangaroos on a number line, both moving in the positive direction.
 
