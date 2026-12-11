@@ -1,19 +1,22 @@
-//                                        Question 9 : Right Align Star Triangle
+//                                        Question 8 : Repeated Number Triangle
 
-// Problem statement: Given n, print a right-aligned triangle. 
-//                    Row 1 has one asterisk and row n has n asterisks. 
-//                    Use leading spaces to align the right edges
+// Problem statement: Given n, print n rows. 
+//                    On row i, print the number i exactly i times, separated by one space.
 
 // Input format: 
 //      One integer n (1 ≤ n ≤ 20).
 // Output format: 
-//      Print n lines. Leading spaces are required; do not add trailing spaces.
+//      Print n lines; row i contains i copies of i.
 
 // Sample Input          Sample Output
-//       4	                  *
-//                           **
-//                          ***
-//                         ****
+//       4	                  1
+//                            2 2
+//                            3 3 3
+//                            4 4 4 4
+
+
+
+
 
 
 
@@ -21,21 +24,18 @@
 
 #include <stdio.h>
 
-int rightAlignTriangle(int n);
+int repNumTriangle(int n);
 
 int main(){
     int n;
     scanf("%d", &n);
-    rightAlignTriangle(n);
+    repNumTriangle(n);
 }
 
-int rightAlignTriangle(int n){
+int repNumTriangle(int n){
     for (int i = 1; i <= n; i++){
-        for (int j = 1; j <= n - i; j++){
-            printf(" ");
-        }
-        for (int k = 1; k <= i; k++){
-            printf("*");
+        for (int j = 1; j <= i; j++){
+            printf("%d ", i);
         }
         printf("\n");
     }
