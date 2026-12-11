@@ -1,4 +1,4 @@
-//                                Question 3 : Electricity Bill Slab
+//                                        Question 4 : Solid Square
 
 // Problem statement: Given a positive integer n, print a square containing n rows and n columns of asterisks (*). 
 // Do not print spaces between asterisks.
