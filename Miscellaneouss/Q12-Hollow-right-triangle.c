@@ -1,4 +1,4 @@
-//                                        Question 11 : Inverted Centered Pyramid
+//                                        Question 12 : Hollow Right Triangle
 
 // Problem statement: Given n, print the outline of a left-aligned right-angled triangle. 
 //                    Print asterisks in the first column, on the diagonal boundary, and across the final row. 
