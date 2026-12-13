@@ -1,4 +1,4 @@
-//                                        Question 10 : Inverted Centered Pyramid
+//                                        Question 11 : Inverted Centered Pyramid
 
 // Problem statement: Given n, print an inverted centered pyramid. 
 //                    The first row contains 2n - 1 asterisks
